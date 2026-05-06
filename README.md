@@ -6,8 +6,8 @@ Este projeto implementa o **Jogo da Velha (Tic-Tac-Toe)** com uma Inteligência 
 
 A aplicação possui interface gráfica desenvolvida com **Tkinter**, permitindo jogar nos modos:
 
-* Humano vs IA (obrigatório)
-* Humano vs Humano (opcional)
+* Humano vs IA 
+* Humano vs Humano 
 
 Além disso, o sistema compara o desempenho entre:
 
@@ -80,7 +80,7 @@ Isso permite visualizar claramente o ganho de eficiência da poda alfa-beta.
 * Python 3
 * Tkinter (interface gráfica)
 
-## 🎮 Como Jogar
+## Como Jogar
 
 1. Escolha o modo de jogo:
 
